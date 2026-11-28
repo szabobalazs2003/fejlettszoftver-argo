@@ -1,7 +1,7 @@
 replicaCount: 1
 appName: enrollment-service
 container:
-  image: ghcr.io/nyomulos/enrollment_service-main:3214f3f
+  image: ghcr.io/nyomulos/enrollment_service-main:30f2fa3
   imagePullPolicy: IfNotPresent
   port: 8000
 service:
